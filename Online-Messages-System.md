@@ -1,6 +1,6 @@
 <h1>📢 Online Messages System</h1>
 <blockquote>
-<p>Introduced in <strong>Better Lib v1.0.102+</strong></p>
+<p>Introduced in <strong>Better Lib v1.0.100+</strong></p>
 </blockquote>
 <p>The <strong>Online Messages System</strong> allows mod developers to display <strong>dynamic messages and clickable links</strong> to players when they join a world or server.<br>
 Messages are fetched from a <strong>remote text file (e.g., GitHub, Pastebin, or your website)</strong> and can be <strong>updated anytime</strong> without requiring users to download a new mod version.</p>
