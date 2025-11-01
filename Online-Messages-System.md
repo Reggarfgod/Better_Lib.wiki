@@ -8,6 +8,8 @@
 The **Online Messages System** allows mod developers to display **dynamic messages and clickable links** to players when they join a world or server.
 Messages are fetched from a **remote text file (e.g., GitHub, Pastebin, or your website)** and can be **updated anytime** without requiring users to download a new mod version.
 
+This system can also be used to push update notifications, letting players know when a new mod version or important announcement is available instantly, and without any manual updates.
+
 ---
 
 ##  Overview
