@@ -62,9 +62,6 @@ public class Demo {
 
         // Register your config
         CONFIG = BetterConfigManager.register(DemoConfig.class);
-
-        // Register config GUI
-        modEventBus.addListener(this::onClientSetup);
     }
 
      //config screen register
