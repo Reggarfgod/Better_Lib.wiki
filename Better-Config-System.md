@@ -67,12 +67,17 @@ public class Demo {
         modEventBus.addListener(this::onClientSetup);
     }
 
-    private void onClientSetup(FMLClientSetupEvent event) {
-        event.enqueueWork(() -> {
-            ConfigScreenHandler.register(MODID, parent ->
-                    BetterConfigScreenFactory.from(DemoConfig.class, CONFIG, parent)
-            );
-        });
+     //config screen register
+    @EventBusSubscriber(modid = MODID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+    public static class ClientModEvents {
+        @SubscribeEvent
+        public static void onClientSetup(FMLClientSetupEvent event) {
+            event.enqueueWork(() -> {
+                ConfigScreenHandler.register("better_lib", parent ->
+                        BetterConfigScreenFactory.from(DemoConfig.class, CONFIG, parent)
+                );
+            });
+        }
     }
 }
 ```
