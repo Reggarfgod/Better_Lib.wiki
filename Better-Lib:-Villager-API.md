@@ -1,5 +1,3 @@
-Here is the updated wiki with the standard asset path requirements for localization and textures added.
-
 ---
 
 # Better Lib: Villager API Documentation
