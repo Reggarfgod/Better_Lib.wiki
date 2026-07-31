@@ -9,30 +9,6 @@ Use the community trade generator: <strong>https://villager-json-generator.verce
 It lets you pick items, costs, results, and trade levels visually and spits out JSON in the exact format this loader expects — paste the output straight into a <code>.json</code> file under your mod's resources.</p>
 </blockquote>
 <hr>
-<h2>Table of Contents</h2>
-<ul>
-<li><a href="https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#quick-start">Quick Start</a></li>
-<li><a href="https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#json-format-reference">JSON Format Reference</a></li>
-<li><a href="https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#loading-methods">Loading Methods</a>
-<ul>
-<li><a href="https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#loadresourcelib-modclass-resourcepath"><code>loadResource</code></a></li>
-<li><a href="https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#loadalllib-modclass-folderpath"><code>loadAll</code></a></li>
-<li><a href="https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#loadlib-json"><code>load</code></a></li>
-</ul>
-</li>
-<li><a href="https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#field-reference">Field Reference</a>
-<ul>
-<li><a href="https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#top-level-fields">Top-level fields</a></li>
-<li><a href="https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#trade-object-fields">Trade object fields</a></li>
-<li><a href="https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#cost--result-object-fields">Cost / Result object fields</a></li>
-</ul>
-</li>
-<li><a href="https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#registry-id-resolution">Registry ID Resolution</a></li>
-<li><a href="https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#error-handling">Error Handling</a></li>
-<li><a href="https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#notes--gotchas">Notes &amp; Gotchas</a></li>
-<li><a href="https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#full-example">Full Example</a></li>
-</ul>
-<hr>
 <h2>Quick Start</h2>
 <ol>
 <li>Create a folder for your profession JSON files, e.g. <code>src/main/resources/villagers/</code>.</li>
