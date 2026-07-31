@@ -166,25 +166,6 @@ Generate trade blocks quickly with the visual tool instead of writing them by ha
 
 ---
 
-## Table of Contents
-
-- [[Quick Start](https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#quick-start)](#quick-start)
-- [[JSON Format Reference](https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#json-format-reference)](#json-format-reference)
-- [[Loading Methods](https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#loading-methods)](#loading-methods)
-  - [`[loadResource](https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#loadresourcelib-modclass-resourcepath)`](#loadresourcelib-modclass-resourcepath)
-  - [`[loadAll](https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#loadalllib-modclass-folderpath)`](#[load](https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#loadlib-json)alllib-modclass-folderpath)
-  - [`load`](#loadlib-json)
-- [[Field Reference](https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#field-reference)](#field-reference)
-  - [[Top-level fields](https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#top-level-fields)](#top-level-fields)
-  - [[Trade object fields](https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#trade-object-fields)](#trade-object-fields)
-  - [[Cost / Result object fields](https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#cost--result-object-fields)](#cost--result-object-fields)
-- [[Registry ID Resolution](https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#registry-id-resolution)](#registry-id-resolution)
-- [[Error Handling](https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#error-handling)](#error-handling)
-- [[Notes & Gotchas](https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#notes--gotchas)](#notes--gotchas)
-- [[Full Example](https://claude.ai/chat/29e4f94e-b652-46da-b7bd-843a9316d84c#full-example)](#full-example)
-
----
-
 ## Quick Start
 
 1. Create a folder for your profession JSON files, e.g. `src/main/resources/villagers/`.
