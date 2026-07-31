@@ -1,3 +1,7 @@
+Here is the updated wiki with the standard asset path requirements for localization and textures added.
+
+---
+
 # Better Lib: Villager API Documentation
 
 Welcome to the Better Lib Villager API wiki! Better Lib is a core library designed for Better Mods and Config. It features a tiny, fluent wrapper to handle the boilerplate of registering villager professions, Points of Interest (POIs), and trades.
@@ -90,6 +94,39 @@ Here are the available configuration methods for a trade:
 ## 4. Finalizing Registration
 
 After defining all your professions and calling `.register()` on each builder, you must call `VILLAGERS.register()` once at the end of your common initialization method. This flushes deferred registries on Forge/NeoForge and acts as a no-op on Fabric, where registration happens immediately.
+
+---
+
+## 5. Assets (Language & Textures)
+
+When registering custom villager professions across these loaders, you will also need to provide the corresponding localization strings and texture overlays in your mod's `src/main/resources` directory.
+
+### Language (Localization) Paths
+
+Define the translation key for your profession inside your language JSON file.
+
+* **File Path:** `src/main/resources/assets/<modid>/lang/en_us.json`
+* **JSON Format:**
+
+```json
+{
+  "entity.minecraft.villager.<modid>.<profession_name>": "Your Custom Trader"
+}
+
+```
+
+### Texture Paths
+
+You must provide the clothing overlay texture for both standard villagers and zombie villagers so the game knows what they should wear when they claim your custom workstation.
+
+* **Standard Villager Texture:**
+`src/main/resources/assets/<modid>/textures/entity/villager/profession/<profession_name>.png`
+* **Zombie Villager Texture:**
+`src/main/resources/assets/<modid>/textures/entity/zombie_villager/profession/<profession_name>.png`
+
+> **Note:** Replace `<modid>` with your mod's ID (e.g., `better_lib`) and `<profession_name>` with the exact string name you passed into `VILLAGERS.profession("name")`.
+> 
+> 
 
 ---
 
