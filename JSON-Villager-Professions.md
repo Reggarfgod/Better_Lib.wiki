@@ -1,6 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>JSON Villager Professions — Wiki</h1>
+<p>Generate trade blocks quickly with the visual tool instead of writing them by hand: https://villager-json-generator.vercel.app/</p>
 <p><code>JsonVillagerLoader</code> lets you define custom villager professions and their trades entirely in JSON, instead of writing Java code with <code>VillagerProfessionBuilder</code> / <code>SimpleTrade</code> by hand. Drop a JSON file in your mod's resources, point the loader at it, and it registers the profession for you.</p>
 <blockquote>
 <p>🔧 <strong>Want to build the JSON by hand-clicking instead of typing it?</strong>
@@ -178,6 +179,8 @@ trades | object | ❌ | none | Map of level (string key, parsed as int) → arra
 <p>Generate trade blocks quickly with the visual tool instead of writing them by hand: <strong>https://villager-json-generator.vercel.app/</strong></p></body></html><!--EndFragment-->
 </body>
 </html># JSON Villager Professions — Wiki
+
+Generate trade blocks quickly with the visual tool instead of writing them by hand: https://villager-json-generator.vercel.app/
 
 `JsonVillagerLoader` lets you define custom villager professions and their trades entirely in JSON, instead of writing Java code with `VillagerProfessionBuilder` / `SimpleTrade` by hand. Drop a JSON file in your mod's resources, point the loader at it, and it registers the profession for you.
 
