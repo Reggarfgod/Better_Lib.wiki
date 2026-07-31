@@ -11,7 +11,7 @@ It lets you pick items, costs, results, and trade levels visually and spits out 
 <hr>
 <h2>Quick Start</h2>
 <ol>
-<li>Create a folder for your profession JSON files, e.g. <code>src/main/resources/data/better_lib or modid/villagers/</code>.</li>
+<li>Create a folder for your profession JSON files, e.g. <code>src/main/resources/data/better_lib/villagers/</code>.</li>
 <li>Add a JSON file per profession (or generate one with the <a href="https://villager-json-generator.vercel.app/">trade generator</a>).</li>
 <li>Load them all at once during mod setup:</li>
 </ol>
